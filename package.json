@@ -1,0 +1,28 @@
+{
+  "name": "event-loop-api",
+  "version": "1.0.0",
+  "description": "Sample API demonstrating Node.js Event Loop concepts: blocking the main thread vs. async/await.",
+  "main": "index.js",
+  "type": "commonjs",
+  "scripts": {
+    "start": "node index.js",
+    "lint": "eslint .",
+    "lint:fix": "eslint . --fix",
+    "format": "prettier --write .",
+    "format:check": "prettier --check ."
+  },
+  "keywords": [
+    "node",
+    "event-loop",
+    "async",
+    "http"
+  ],
+  "author": "",
+  "license": "MIT",
+  "devDependencies": {
+    "@eslint/js": "^9.13.0",
+    "eslint": "^9.13.0",
+    "globals": "^15.11.0",
+    "prettier": "^3.3.3"
+  }
+}
